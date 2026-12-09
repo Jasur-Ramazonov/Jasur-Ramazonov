@@ -8,3 +8,7 @@ Backend Developer working with Python, Django REST Framework and PostgreSQL.
 ## Tech
 
 Python, Django, Django REST Framework, PostgreSQL, Redis, Celery, JWT / OAuth 2.0, Django Channels / WebSocket, AsyncIO, Git
+
+## Contact
+
+Telegram: [@jasur_ramazonov](https://t.me/jasur_ramazonov)
